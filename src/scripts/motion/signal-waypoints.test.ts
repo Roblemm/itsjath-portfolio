@@ -19,24 +19,16 @@ describe("signal waypoint path", () => {
   it("keeps the homepage waypoints moving downward through proof", () => {
     const tops = [
       "signal-waypoint--hero-start",
-      "signal-waypoint--manifesto-in",
-      "signal-waypoint--manifesto-out",
       "signal-waypoint--stats",
     ].map(waypointTop);
 
     expect(tops).toEqual([...tops].sort((a, b) => a - b));
   });
 
-  it("keeps the proof waypoint below the approach exit so the signal travels downward", () => {
-    expect(waypointTop("signal-waypoint--stats")).toBeGreaterThan(
-      waypointTop("signal-waypoint--manifesto-out"),
-    );
-  });
-
-  it("marks sticky approach waypoints for live measurement", () => {
+  it("connects the hero directly to proof on the homepage", () => {
     const source = readFileSync(join(pagesDir, "index.astro"), "utf8");
+    const chapters = [...source.matchAll(/data-chapter="([^"]+)"/g)].map((match) => match[1]);
 
-    expect(source).toContain('class="manifesto__sticky"');
-    expect(source).toContain("data-signal-live-waypoints");
+    expect(chapters.slice(0, 2)).toEqual(["hero", "proof"]);
   });
 });

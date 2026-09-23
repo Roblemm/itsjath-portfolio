@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import IntroSequence from '../components/global/IntroSequence.astro';
 import Signal from '../components/global/Signal.astro';
-import { EDUCATION, SITE } from '../utils/site';
+import { EDUCATION } from '../utils/site';
 
 const stats = [
  { value: 78, suffix: 'M+', label: 'Plays & views', icon: 'play' },
@@ -70,37 +70,6 @@ const capabilities = [
  data-gold="0.12"
  aria-hidden="true"
  ></span>
- </section>
-
- <!-- Scene 2: Manifesto -->
-    <section class="scene scene--manifesto" data-manifesto>
-      <div class="manifesto__sticky" data-signal-live-waypoints>
- <div class="container">
- <p class="scene__index">Approach</p>
- <p class="manifesto__text" data-split>
- I operate at the intersection of creativity, technology, and business, turning unclear problems into finished outcomes.
- </p>
- <p class="manifesto__sign" data-split-fade>{SITE.title}</p>
- </div>
- <span
- class="signal-waypoint signal-waypoint--manifesto-in"
- data-signal-waypoint
- data-chapter="approach"
- data-energy="1"
- data-energy-mobile="0.85"
- data-gold="0.08"
- aria-hidden="true"
- ></span>
- <span
- class="signal-waypoint signal-waypoint--manifesto-out"
- data-signal-waypoint
- data-chapter="approach"
- data-energy="1.15"
- data-energy-mobile="0.95"
- data-gold="0.18"
- aria-hidden="true"
- ></span>
- </div>
  </section>
 
  <!-- Scene 3: Stats -->
