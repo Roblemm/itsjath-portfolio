@@ -1,0 +1,54 @@
+---
+import Page from '../../layouts/Page.astro';
+import '../../styles/base.css';
+import '../../styles/home.css';
+import '../../styles/app.css';
+---
+
+<Page title="The app my company runs on, by Jathniel Ahonsi" description="One app for money, hiring and projects, with an AI that works inside it." class="case">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f7"/><stop offset=".45" stop-color="#aeb5ba"/><stop offset=".6" stop-color="#e3e7e9"/><stop offset="1" stop-color="#8b9398"/></linearGradient></defs><symbol id="clip" viewBox="0 0 40 100"><path d="M27 28v46a7 7 0 0 1-14 0V20a11 11 0 0 1 22 0v58a15 15 0 0 1-30 0V30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M26 28v46M34 20v58M6 78V31" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.1"/></symbol></svg>
+<header class="ctop wrap"><a class="dymo" href="/">itsjath</a><a href="/">Back to my work</a></header>
+<main>
+  <section class="chero wrap on-dark">
+    <h1>I built the app my company runs on.</h1>
+    <p class="say">It replaced the spreadsheets and scattered tools we used for money, hiring and projects.</p>
+    <div class="cfold"><span class="cfold__tab">The real app, with sample data</span>
+      <figure class="shot"><svg class="onclip" aria-hidden="true"><use href="#clip"/></svg><img src="/img/app-overview.webp" width="1440" height="1000" alt="The app’s overview screen. It shows cash left after bills and plans, and which payments are overdue."></figure></div>
+    <dl class="cnums"><div><dt>17</dt><dd>screens my team works from</dd></div><div><dt>71</dt><dd>tools its AI can use</dd></div><div><dt>144,000+</dt><dd>team messages it can search</dd></div></dl>
+  </section>
+
+  <section class="cpart wrap" id="twice">
+    <div class="ctext"><h2>Nobody gets paid twice.</h2><p class="say">People double click. Wifi drops. The app remembers every payment request, so sending it again does nothing. If a step fails halfway, it undoes the whole thing.</p></div>
+    <div class="till paper"><div class="till__h"><p><b>Sam</b>New website</p><strong>$5,200</strong></div>
+      <button class="btn" id="pay">Pay Sam</button>
+      <ol id="tape" aria-live="polite"><li class="hint">Go ahead, click it as many times as you want.</li></ol>
+      <p class="till__t"><span>Sam got</span><b id="got">$0</b></p></div>
+  </section>
+
+  <section class="cpart cpart--flip wrap">
+    <div class="ctext"><h2>You can see where every dollar went.</h2><p class="say">What’s paid, what’s owed and what’s already promised are kept apart, so nobody spends the same money twice.</p></div>
+    <figure class="shot shot--b"><svg class="onclip" aria-hidden="true"><use href="#clip"/></svg><img src="/img/app-budget.webp" width="1150" height="684" loading="lazy" alt="The whole budget split across projects, with what’s left at the bottom."></figure>
+  </section>
+
+  <section class="cpart cpart--ai">
+    <div class="wrap"><div class="ctext"><h2>Then I gave it an AI.</h2><p class="say">Truboo works inside the app. It reads the team chat, checks the projects and the money, and does the follow up. I decided what it’s allowed to touch.</p></div>
+    <div class="rules">
+      <div class="rule" style="--c:#c8dfb4"><h3>It can</h3><ul><li>Search every project, payment and applicant</li><li>Message the team</li><li>Write down a payment</li></ul></div>
+      <div class="rule" style="--c:#f7d44c"><h3>It shows me first</h3><ul><li>Deleting a message</li><li>Deleting an agreement</li></ul></div>
+      <div class="rule" style="--c:#f3b0ac"><h3>It can’t</h3><ul><li>Send money</li><li>Edit someone else’s message</li><li>Change who can log in</li></ul></div>
+    </div>
+    <p class="rules__f">Every change it makes gets written down, with the reason.</p></div>
+  </section>
+
+  <section class="cpart wrap" id="slim">
+    <div class="ctext"><h2>The search got so big it almost filled the database.</h2><p class="say">One search index had grown to 247 MB, for about 6 MB of actual text. I rebuilt it and lost nothing. All 144,835 messages were still there.</p></div>
+    <div class="sizes" role="img" aria-label="The database went from 422 megabytes to 189 megabytes"><div style="--h:100%;--c:#f3b0ac"><b>422 MB</b><i></i><span>Before</span></div><div style="--h:44.9%;--c:#c8dfb4"><b>189 MB</b><i></i><span>After</span></div></div>
+  </section>
+
+  <section class="cend wrap on-dark"><h2>Need something like this?</h2><a class="btn gold" href="/#contact">Send me a note</a>
+    <p class="tech"><span class="dymo">Next.js</span><span class="dymo">TypeScript</span><span class="dymo">React</span><span class="dymo">PostgreSQL</span><span class="dymo">Cloudflare</span></p></section>
+</main>
+<script>
+  import '../../scripts/app.js';
+</script>
+</Page>

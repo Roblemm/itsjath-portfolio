@@ -1,0 +1,36 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  class?: string;
+  hidden?: boolean; // unlisted pages stay out of search results
+}
+const { title, description, class: cls, hidden = false } = Astro.props;
+const url = new URL(Astro.url.pathname, Astro.site);
+const image = new URL('/img/share.jpg', Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {hidden ? <meta name="robots" content="noindex, nofollow" /> : <link rel="canonical" href={url} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    {!hidden && <meta property="og:image" content={image} />}
+    <meta name="twitter:card" content={hidden ? 'summary' : 'summary_large_image'} />
+    <meta name="theme-color" content="#14503a" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Covered+By+Your+Grace&display=swap" />
+  </head>
+  <body class={cls}>
+    <slot />
+  </body>
+</html>

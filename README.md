@@ -1,13 +1,12 @@
 # itsjath
 
-Personal site for [Jathniel Ahonsi](https://github.com/Roblemm), built with Astro, TypeScript, and GSAP.
+Personal site for [Jathniel Ahonsi](https://github.com/Roblemm), built with Astro.
 
 ## Stack
 
 - [Astro](https://astro.build), static site generation with selective hydration
-- TypeScript, strict mode
-- GSAP, motion and route transitions
-- Custom CSS, design tokens, no utility framework
+- Plain CSS and JavaScript, no framework
+- One Vercel function (`api/note.js`) that emails the contact form
 
 ## Requirements
 
@@ -37,14 +36,12 @@ Open [http://localhost:4321](http://localhost:4321).
 ## Project structure
 
 ```text
-src/
-+-- components/   # UI components by route
-+-- content/      # Markdown content collections
-+-- layouts/      # Page layouts
-+-- pages/        # File-based routes
-+-- scripts/      # Client-side motion and utilities
-+-- styles/       # Global CSS and tokens
-+-- utils/        # Shared constants and helpers
+src/pages/     # home, business (unlisted), work/company-app, resume-qr, 404
+src/layouts/   # shared page shell
+src/scripts/   # one script per page, plus shared.js
+src/styles/    # one stylesheet per page, plus base.css
+api/           # contact form sender, needs RESEND_API_KEY in Vercel
+archive/       # old write-ups and pictures, not on the site
 ```
 
 ## Deployment

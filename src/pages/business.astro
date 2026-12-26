@@ -1,0 +1,120 @@
+---
+import Page from '../layouts/Page.astro';
+import '../styles/base.css';
+import '../styles/home.css';
+import '../styles/business.css';
+const sends = Boolean(process.env.RESEND_API_KEY); // set in Vercel, the form sends from the page
+---
+
+<Page title="Jathniel Ahonsi, software and AI for growing companies" description="I connect your phones, quotes, schedule, ads and QuickBooks so jobs stop getting lost." class="biz" hidden>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f7"/><stop offset=".45" stop-color="#aeb5ba"/><stop offset=".6" stop-color="#e3e7e9"/><stop offset="1" stop-color="#8b9398"/></linearGradient></defs><symbol id="clip" viewBox="0 0 40 100"><path d="M27 28v46a7 7 0 0 1-14 0V20a11 11 0 0 1 22 0v58a15 15 0 0 1-30 0V30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M26 28v46M34 20v58M6 78V31" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.1"/></symbol>
+<symbol id="binder" viewBox="0 0 100 80"><path d="M37 46 30 12a8 8 0 0 1 8-9h24a8 8 0 0 1 8 9l-7 34" fill="none" stroke="#c4cace" stroke-width="4.5"/><path d="M8 78 22 40h56l14 38z" fill="#1c1c1c"/><path d="M22 40h56l3 8H19z" fill="#4a4a4a"/><path d="M12 72h76" stroke="#3a3a3a" stroke-width="2"/></symbol>
+<symbol id="clamp" viewBox="0 0 200 92"><path d="M10 90q2-36 32-42h26q4-44 32-44t32 44h26q30 6 32 42z" fill="url(#steel)" stroke="#7d858a" stroke-width="1.5"/><circle cx="100" cy="28" r="10" fill="#14503a" stroke="#7d858a" stroke-width="2"/><path d="M14 78h172" stroke="#70787d" stroke-width="2"/><path d="M44 54h112" stroke="#fff" stroke-opacity=".7" stroke-width="2"/></symbol>
+</svg>
+<header class="mast wrap">
+  <a class="dymo" href="/">itsjath</a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#how">How it works</a><a href="#questions">Questions</a><a class="btn gold" href="#contact">Contact</a></nav>
+</header>
+
+<main>
+  <section class="open wrap">
+    <div class="open__text">
+      <h1>You’re losing money between your apps.</h1>
+      <p class="say">I’m Jathniel Ahonsi. I connect your phones, quotes, schedule, ads and QuickBooks so jobs stop getting lost. Then I put AI on the work nobody has time for.</p>
+      <a class="btn gold" href="#contact">Tell me what you need</a>
+    </div>
+    <div class="scene">
+      <div class="scene__back"></div>
+      <div class="hqp paper" aria-hidden="true">
+        <svg class="onclip" aria-hidden="true"><use href="#clip"/></svg>
+        <div class="hqp__top">Company HQ</div>
+        <ul class="hqp__nav"><li>Projects</li><li>Hiring</li><li class="on">Payments</li><li>Budgets</li><li>Ads</li><li>Analytics</li></ul>
+        <div class="hqp__main">
+          <div class="hqp__req"><p><b>Contractor payment</b>Website redesign</p><strong>$4,500</strong></div>
+          <p class="hqp__b"><b>Project budget</b>$16,500 left</p><div class="hqp__bar"><i></i></div>
+          <ol><li>No duplicates</li><li>Budget updated</li><li>Team told</li></ol>
+        </div>
+      </div>
+      <dl class="scene__lip">
+        <div><dt>54,000,000+</dt><dd>times people showed up for something I made</dd></div>
+        <div><dt>#1 trending</dt><dd>in its category on YouTube</dd></div><div><dt>100+</dt><dd>people I’ve led</dd></div><div><dt>6 years</dt><dd>running my own company</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <h2 class="wrap">What I can do for you</h2>
+    <div class="folder"><div class="ftabs" id="picks" role="tablist" aria-label="Services"><button role="tab" aria-controls="show-lead" id="t-lead"><span>Sales</span></button><button role="tab" aria-controls="show-ai" id="t-ai"><span>AI</span></button><button role="tab" aria-controls="show-ops" id="t-ops"><span>Operations</span></button></div>
+    <div class="show" id="show">
+    <div class="panel" role="tabpanel" id="show-lead" aria-labelledby="t-lead">
+      <div><h3>I follow every lead until it pays.</h3><p>I connect the tools you already have, from the first call to the paid invoice. Then your ads learn which customers to go find more of.</p><button class="btn" id="link">Connect them</button><p class="backed"><b>It’s all yours</b>It runs in your own accounts, and you get written instructions for how it works.</p></div>
+      <div class="demo lead1" id="lead"><div class="hub__top"><span>One new customer</span></div>
+        <ol><li><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M12 8l5 1 2 7-4 3c2 4 4 6 8 8l3-4 7 2 1 5c-1 3-4 4-7 3C16 30 9 22 8 13c0-3 2-5 4-5z"/></svg><i>Phone</i><p><span class="bad">Missed call from an ad</span><span class="good">Missed call from an ad</span></p></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M7 9h26v18H18l-7 6v-6H7zM14 16h12M14 21h7"/></svg><i>Texts</i><p><span class="bad">Nobody texted back</span><span class="good">Texted back in seconds</span></p></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M11 6h13l6 6v22H11zM24 6v6h6M16 19h9M16 25h9"/></svg><i>Quotes</i><p><span class="bad">Sat there for two weeks</span><span class="good">Followed up until they said yes</span></p></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M7 11h26v20H7zM7 17h26M13 25h7"/></svg><i>QuickBooks</i><p><span class="bad">Never invoiced</span><span class="good">Invoiced and paid</span></p></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M8 32V22M17 32V14M26 32v-8M34 32V8"/></svg><i>Google Ads</i><p><span class="bad">Looks like the ad failed</span><span class="good">Goes after more jobs like it</span></p></li></ol>
+        <div class="agent__ask" aria-live="polite"><p><b>$8,400</b><span id="leadsay">job, gone to someone else</span></p></div></div>
+    </div>
+    <div class="panel" role="tabpanel" id="show-ai" aria-labelledby="t-ai" hidden>
+      <div><h3>AI that finishes the job.</h3><p>It reads your email, checks your quotes and writes the reply, then waits for your OK. A leading AI research lab has paid me to find what its AI gets wrong, so I build yours to catch mistakes.</p><p class="backed"><b>71 tools</b>are what the AI I built uses to get work done for my team</p></div>
+      <div class="demo agent" id="agent"><div class="hub__top"><span>Nobody’s in yet</span><span>5:42 am</span></div>
+        <ol><li><i>Inbox</i><b>Your supplier raised prices 9%</b></li><li><i>CRM</i><b>14 open quotes would lose money</b></li><li><i>Price list</i><b>Repriced all 14 to keep your margin</b></li><li><i>Drafts</i><b>Wrote a note to each customer</b></li></ol>
+        <div class="agent__ask"><p><b>$12,900</b><span id="agentsay">at risk until these go out</span></p><button class="btn gold" id="send">Send all 14</button></div></div>
+    </div>
+    <div class="panel" role="tabpanel" id="show-ops" aria-labelledby="t-ops" hidden>
+      <div><h3>Change it once and every tool updates.</h3><p>I connect the calendar, customer list and books your team already uses. If they can’t do the job, I’ll build what’s missing.</p><button class="btn" id="shake">Crew 2’s truck breaks down</button><p class="backed"><b>17 screens</b>run hiring, payments, budgets and ads at my company</p></div>
+      <div class="demo plan" id="plan"><div class="hub__top">This week</div>
+        <div class="plan__grid"><ol class="plan__days" aria-hidden="true"><li>Mon</li><li>Tue</li><li>Wed</li><li>Thu</li><li>Fri</li></ol>
+          <div class="plan__rows"><p>Crew 1</p><p class="down">Crew 2</p><p>Crew 3</p><ul><li class="" style="--r:0;--d:0;--r2:0;--d2:0">Hill St</li><li class="" style="--r:0;--d:1;--r2:0;--d2:1">Oak Ave</li><li class="" style="--r:0;--d:3;--r2:0;--d2:3">Pine Ct</li><li class="mv" style="--r:1;--d:0;--r2:2;--d2:0">Elm St</li><li class="mv" style="--r:1;--d:2;--r2:0;--d2:2">Lake Rd</li><li class="mv" style="--r:1;--d:4;--r2:2;--d2:4">Mill St</li><li class="" style="--r:2;--d:1;--r2:2;--d2:1">Bay Dr</li><li class="" style="--r:2;--d:2;--r2:2;--d2:2">Fox Ln</li><li class="" style="--r:2;--d:3;--r2:2;--d2:3">Park Pl</li></ul></div></div>
+        <ul class="done" aria-live="polite"><li><b>Calendar</b>3 jobs moved</li><li><b>Inventory</b>Parts sent over</li><li><b>Texts</b>3 customers told</li><li><b>QuickBooks</b>Payroll updated</li></ul></div>
+    </div>
+    </div>
+    </div>
+    <div class="more wrap"><h2>I also take on</h2>
+      <ul class="files">
+        <li><div class="art art--book"><p>Order 2081</p><b>Out for delivery</b><span>Paid $3,460</span></div><div class="files__lip"><h3>Customer apps</h3><p>Your customers log in, order, pay and track it themselves.</p></div></li>
+        <li><div class="art art--subs"><p>Reviews app</p><p>Texting app</p><p>Forms app</p><em class="stamp hit2">CANCELED</em></div><div class="files__lip"><h3>Fewer subscriptions</h3><p>I’ll build the part you really use, and you’ll own it.</p></div></li>
+        <li><div class="art art--old"><i></i><svg viewBox="0 0 60 24" aria-hidden="true"><path d="M2 12h52M44 3l11 9-11 9" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><i></i></div><div class="files__lip"><h3>Software rescues</h3><p>I’ll move you off the old system nobody wants to touch, and bring your data with you.</p></div></li>
+        <li><div class="art art--led"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="files__lip"><h3>Running the project</h3><p>I’ve led 100+ people across 15+ projects. I can run yours start to finish.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="how wrap" id="how">
+    <h2>How it works</h2>
+    <ol>
+      <li><div class="step step--talk" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h3>We talk</h3><p>You walk me through how the company runs and where it loses time or money.</p></li>
+      <li><div class="step step--plan" aria-hidden="true"><svg class="onbinder" aria-hidden="true"><use href="#binder"/></svg><b>Plan and price</b><i></i><i></i><i></i><em class="stamp ok">APPROVED</em></div><h3>You get a plan and a price</h3><p>Both in writing before any work starts.</p></li>
+      <li><div class="step step--yours" aria-hidden="true"><i></i><i></i><div><span>Your accounts</span><span>Your instructions</span></div></div><h3>I build it and keep improving it</h3><p>I can stay on month to month. Everything lives in your accounts either way.</p></li>
+    </ol>
+  </section>
+
+  <section class="fair wrap" id="questions">
+    <div class="fair__sheet"><svg class="onbinder" aria-hidden="true"><use href="#binder"/></svg>
+    <h2>Common questions</h2>
+    <dl>
+      <div><dt>Can I see your work?</dt><dd>Yes. I built the software and AI my own company runs on every day. <a href="/">See my work</a></dd></div>
+      <div><dt>Who owns it when it’s done?</dt><dd>You do. It’s in your accounts, with written instructions.</dd></div>
+      <div><dt>Do we have to switch software?</dt><dd>Usually not. I’d rather connect what you already use.</dd></div>
+      <div><dt>Do you take small fixes?</dt><dd>Yes. A broken form or ads that aren’t tracking right is a fine place to start.</dd></div>
+      <div><dt>Do you work with medical and dental offices?</dt><dd>Yes, on anything that doesn’t involve patient calls, messages or records.</dd></div>
+      <div><dt>Do you work with agencies?</dt><dd>Yes. You keep the client relationship and I handle the technical work.</dd></div>
+    </dl></div>
+  </section>
+</main>
+
+<section class="contact wrap on-dark" id="contact">
+  <div><h2>Tell me about your company.</h2><p class="say">I read every message myself. I’m in Indiana and I work with companies anywhere.</p><p class="contact__mail"><a href="mailto:jatahonsi@gmail.com">jatahonsi@gmail.com</a></p></div>
+  <div class="board2"><svg class="onclamp" aria-hidden="true"><use href="#clamp"/></svg>
+  <form data-pad data-sends={sends || undefined} id="pad">
+    <label>Your name <input name="from" autocomplete="name" required></label>
+    {sends && <label>Your email <input name="email" type="email" autocomplete="email" required /></label>}
+    {sends && <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="trap" />}
+    <label>Business <input name="business" autocomplete="organization"></label>
+    <label>What would you fix first? <textarea name="msg" rows="5" required></textarea></label>
+    <button class="btn">{sends ? 'Send it' : 'Write the email'}</button>
+    <small>{sends ? 'I read every note myself.' : 'This opens your email app with your message filled in.'}</small>
+  </form></div>
+</section>
+<footer class="bye wrap on-dark"><span>Jathniel Ahonsi</span><a href="/">See my other work</a></footer>
+<script>
+  import '../scripts/business.js';
+</script>
+</Page>
